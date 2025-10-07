@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Simple Calculator</title>
+</head>
+<body>
+    <div class="calculator w-full h-dvh flex justify-center items-center">
+        <div class="content w-90 h-120 bg-gray-900 text-white rounded-2xl p-5 font-bold">
+            <input type="text" class="output w-full rounded-2xl bg-green-50 text-black h-15 flex items-center pl-3" disabled/>
+            <div class="input h-95 flex flex-col mt-5">
+                <div class="row">
+                    <div class="bg-red-500" id="clear">C</div>
+                    <div class="bg-gray-400" >(</div>
+                    <div class="bg-gray-400" >)</div>
+                    <div class="bg-yellow-600" >/</div>
+                </div>
+                <div class="row">
+                    <div class="bg-green-700" >8</div>
+                    <div class="bg-green-700" >9</div>
+                    <div class="bg-green-700" >7</div>
+                    <div class="bg-yellow-600" >*</div>
+                </div>
+                <div class="row">
+                    <div class="bg-green-700" >4</div>
+                    <div class="bg-green-700" >5</div>
+                    <div class="bg-green-700" >6</div>
+                    <div class="bg-yellow-600" >-</div>
+                </div>
+                <div class="row">
+                    <div class="bg-green-700" >1</div>
+                    <div class="bg-green-700" >2</div>
+                    <div class="bg-green-700" >3</div>
+                    <div class="bg-yellow-600" >+</div>
+                </div>
+                <div class="row">
+                    <div class="bg-red-500" id="del">DEL</div>
+                    <div class="bg-green-700" >0</div>
+                    <div class="bg-gray-400" >.</div>
+                    <div class="bg-blue-700" id="equal">=</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
